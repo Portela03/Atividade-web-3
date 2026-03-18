@@ -1,0 +1,88 @@
+{
+  "info": {
+    "name": "Agenda API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Listar todos os contatos",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:3000/contatos",
+          "host": ["localhost"],
+          "port": "3000",
+          "path": ["contatos"]
+        }
+      }
+    },
+    {
+      "name": "Buscar contato por ID",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:3000/contatos/1",
+          "host": ["localhost"],
+          "port": "3000",
+          "path": ["contatos", "1"]
+        }
+      }
+    },
+    {
+      "name": "Criar contato",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"nome\": \"João Silva\",\n  \"idade\": 25,\n  \"empresa\": \"Tech Co\",\n  \"email\": \"joao@email.com\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:3000/contatos",
+          "host": ["localhost"],
+          "port": "3000",
+          "path": ["contatos"]
+        }
+      }
+    },
+    {
+      "name": "Atualizar contato",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"nome\": \"João Silva Atualizado\",\n  \"idade\": 26,\n  \"empresa\": \"Nova Empresa\",\n  \"email\": \"joao.novo@email.com\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:3000/contatos/1",
+          "host": ["localhost"],
+          "port": "3000",
+          "path": ["contatos", "1"]
+        }
+      }
+    },
+    {
+      "name": "Deletar contato",
+      "request": {
+        "method": "DELETE",
+        "url": {
+          "raw": "http://localhost:3000/contatos/1",
+          "host": ["localhost"],
+          "port": "3000",
+          "path": ["contatos", "1"]
+        }
+      }
+    }
+  ]
+}
